@@ -8,6 +8,7 @@
   ],
   "name": "d2l-fetch-dedupe",
   "type": "module",
+  "repository": "https://github.com/Brightspace/d2l-fetch-dedupe.git",
   "main": "src/index.js",
   "author": "D2L Corporation",
   "license": "Apache-2.0",
